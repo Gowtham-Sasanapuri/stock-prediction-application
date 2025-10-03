@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#container{
+    background-image: linear-gradient(to bottom, #008eac, #1d465e,#0c2a3c,#041e2f);
+    color: #d6eeec;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+#header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 15vh;
+    width: 100vw;
+    /* border: 1px solid #d6eeec; */
+}
+
+#header h1{ 
+    font-size: 4rem;
+    text-shadow: 3px 2px 10px #d6eeec;
+}
+
+.stock_img{
+    height: 10vh;
+    margin-right: 1rem;
+    width: 10vw;
+}
+
+#contents{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 70vw;
+    /* transform: translateX(-50%); */
+    /* left: 50%; */
+    height: 25vw;
+    position: relative;
+    /* border: 1px solid #d6eeec; */
+    border-radius: 24px;
+    background-color: #1d465e;
+    /* top: 12%; */
+    box-shadow: 1px 2px 15px 1px #d6eeeca8;
+    transition: all 0.3s ease;
+}
+
+#contents:hover{
+    box-shadow: 1px 2px 25px 5px #d6eeec;
+    transform: scale(1.02);
+    
+}
+
+#left{
+    
+    padding: 1rem;
+    border-radius: 12px;
+}
+
+#left p{
+    width: 25vw;
+    font-size: 1rem;
+    text-align: left;
+}
+
+.stock_img{
+    height: 40vh;
+    width: 35vw;
+    border-radius: 12px;
+    box-shadow: 2px 2px 15px 1px #d6eeec9a;
+}
+
+.btn{
+    display: flex;
+    position: relative;
+    /* border: 1px solid #d6eeec; */
+    /* top: 20%; */
+    justify-content: center;
+    align-items: center;
+}
+
+.btn button{
+    background-color: #008eac;
+    border: none;
+    border-radius: 12px;
+    color: #d6eeec;
+    cursor: pointer;
+    font-size: 1.5rem;
+    padding: 0.5rem 1rem;
+    transition: all 0.3s ease;
+}
+
+.btn button:hover{
+    background-color: #d6eeec;
+    color: #008eac;
+    box-shadow: 2px 2px 15px 1px #d6eeec;
+    transform: scale(1.1);
+}
